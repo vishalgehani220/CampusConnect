@@ -1,17 +1,17 @@
 
 /* =================================
-   GLOBAL SETTINGS
+   CAMPUSCONNECT - BURGUNDY THEME
 ================================= */
 
 :root {
-    --primary: #14213d;
-    --primary-light: #233d65;
-    --gold: #d69e28;
-    --gold-light: #e6b84c;
-    --text: #64748b;
-    --light-bg: #f4f7fb;
-    --white: #ffffff;
-    --border: #e5eaf1;
+    --primary: #4A2330;
+    --primary-light: #713D4B;
+    --gold: #A87979;
+    --gold-light: #C69F9C;
+    --text: #76666A;
+    --light-bg: #F7F3F0;
+    --white: #FFFFFF;
+    --border: #E8DDD9;
 }
 
 * {
@@ -32,7 +32,6 @@ section {
     overflow: hidden;
 }
 
-
 /* =================================
    NAVBAR
 ================================= */
@@ -49,7 +48,7 @@ section {
 }
 
 .custom-navbar .nav-link {
-    color: #e2e8f0;
+    color: #E8D9D2;
     margin-left: 12px;
     transition: color 0.3s ease;
 }
@@ -76,13 +75,12 @@ section {
     color: var(--primary);
 }
 
-
 /* =================================
    HOME HERO SECTION
 ================================= */
 
 .hero {
-    background-color: var(--primary);
+    background: linear-gradient(120deg, #4A2330, #713D4B);
     padding: 80px 0;
 }
 
@@ -103,7 +101,7 @@ section {
 }
 
 .hero p {
-    color: #e2e8f0;
+    color: #E8D9D2;
     line-height: 1.8;
 }
 
@@ -114,13 +112,12 @@ section {
     border-radius: 16px;
 }
 
-
 /* =================================
    FEATURES SECTION
 ================================= */
 
 .features-section {
-    background-color: #f8fafc;
+    background-color: var(--light-bg);
     padding: 80px 0;
 }
 
@@ -155,7 +152,7 @@ section {
 
 .feature-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    box-shadow: 0 15px 35px rgba(74,35,48,0.10);
 }
 
 .feature-image {
@@ -208,13 +205,12 @@ section {
     color: var(--gold);
 }
 
-
 /* =================================
    ABOUT HERO SECTION
 ================================= */
 
 .about-hero {
-    background: linear-gradient(120deg, #101b33, #1c3154);
+    background: linear-gradient(120deg, #4A2330, #713D4B);
     padding: 100px 0;
     color: var(--white);
 }
@@ -245,7 +241,7 @@ section {
 }
 
 .about-hero p {
-    color: #cbd5e1;
+    color: #E8D9D2;
     font-size: 17px;
     line-height: 1.9;
     max-width: 480px;
@@ -276,7 +272,6 @@ section {
     box-shadow: 0 25px 50px rgba(0,0,0,0.25);
 }
 
-
 /* =================================
    WHO WE ARE SECTION
 ================================= */
@@ -305,9 +300,8 @@ section {
     height: 390px;
     object-fit: cover;
     border-radius: 18px;
-    box-shadow: 0 15px 35px rgba(20,33,61,0.10);
+    box-shadow: 0 15px 35px rgba(74,35,48,0.10);
 }
-
 
 /* =================================
    MISSION AND VISION
@@ -330,7 +324,6 @@ section {
     margin: 15px 0 45px;
 }
 
-
 .mission-card,
 .vision-card {
     background-color: var(--white);
@@ -344,15 +337,8 @@ section {
 
 .mission-card:hover,
 .vision-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 18px 35px rgba(20,33,61,0.10);
-}
-
-
-.mission-card:hover,
-.vision-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 20px 40px rgba(20,33,61,0.09);
+    box-shadow: 0 20px 40px rgba(74,35,48,0.09);
 }
 
 .mission-card h3,
@@ -371,13 +357,12 @@ section {
     margin-bottom: 0;
 }
 
-
 /* =================================
    REGISTRATION SECTION
 ================================= */
 
 .registration-section {
-    background-color: #f8fafc;
+    background-color: var(--light-bg);
     padding: 80px 0;
     min-height: 85vh;
 }
@@ -386,7 +371,7 @@ section {
     background-color: var(--white);
     padding: 40px;
     border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.07);
+    box-shadow: 0 10px 30px rgba(74,35,48,0.07);
 }
 
 .registration-card h2 {
@@ -413,10 +398,16 @@ section {
 
 .registration-card .btn-warning {
     background-color: var(--gold);
+    color: var(--primary);
     border: none;
     padding: 13px;
     font-weight: 700;
     margin-top: 10px;
+}
+
+.registration-card .btn-warning:hover {
+    background-color: var(--primary);
+    color: var(--white);
 }
 
 .welcome-content {
@@ -443,7 +434,6 @@ section {
     line-height: 1.8;
     margin-top: 20px;
 }
-
 
 /* =================================
    CONTACT SECTION
@@ -489,7 +479,7 @@ section {
 }
 
 .contact-info > p {
-    color: #cbd5e1;
+    color: #E8D9D2;
     line-height: 1.9;
     margin-bottom: 35px;
 }
@@ -505,13 +495,13 @@ section {
 }
 
 .contact-item p {
-    color: #e2e8f0;
+    color: #E8D9D2;
     line-height: 1.7;
     margin-bottom: 0;
 }
 
 .contact-form {
-    background-color: #f8fafc;
+    background-color: var(--light-bg);
     padding: 40px;
     border: 1px solid var(--border);
     border-radius: 16px;
@@ -533,7 +523,7 @@ section {
 
 .contact-form .form-control {
     padding: 13px 15px;
-    border: 1px solid #dce3ec;
+    border: 1px solid var(--border);
     border-radius: 8px;
     background-color: var(--white);
 }
@@ -542,7 +532,7 @@ section {
 .registration-card .form-control:focus,
 .registration-card .form-select:focus {
     border-color: var(--gold);
-    box-shadow: 0 0 0 3px rgba(214,158,40,0.15);
+    box-shadow: 0 0 0 3px rgba(168,121,121,0.15);
 }
 
 .contact-form .btn-warning {
@@ -560,20 +550,15 @@ section {
     color: var(--white);
 }
 
-
 /* =================================
    RESPONSIVE DESIGN
 ================================= */
 
 @media (max-width: 768px) {
 
-    /* Navbar */
-
     .custom-navbar {
         padding: 14px 18px;
     }
-
-    /* Hero */
 
     .hero {
         padding: 50px 0;
@@ -583,8 +568,6 @@ section {
         height: 300px;
     }
 
-    /* Features */
-
     .features-title {
         font-size: 28px;
     }
@@ -592,8 +575,6 @@ section {
     .feature-image {
         height: 210px;
     }
-
-    /* About */
 
     .about-hero {
         padding: 65px 0;
@@ -624,8 +605,6 @@ section {
         padding: 30px 25px;
     }
 
-    /* Registration */
-
     .registration-section {
         padding: 40px 0;
     }
@@ -638,18 +617,35 @@ section {
         font-size: 34px;
     }
 
-    /* Contact */
-
     .contact-info,
     .contact-form {
         padding: 25px;
     }
+
+    .upcoming-events {
+        padding: 55px 0;
+    }
+
+    .featured-event-image {
+        height: 260px;
+    }
+
+    .featured-event-content {
+        padding: 28px;
+    }
+
+    .featured-event-content h2 {
+        font-size: 29px;
+    }
+
+    .main-footer {
+        padding: 45px 0 20px;
+    }
+
+    .footer-bottom {
+        margin-top: 30px;
+    }
 }
-
-
-/* =================================
-   SMALL MOBILE SCREENS
-================================= */
 
 @media (max-width: 480px) {
 
@@ -675,7 +671,6 @@ section {
     .contact-form {
         padding: 22px;
     }
-
 }
 
 /* =================================
@@ -683,27 +678,27 @@ section {
 ================================= */
 
 .main-footer {
-    background-color: #14213d;
-    color: white;
+    background-color: var(--primary);
+    color: var(--white);
     padding: 65px 0 20px;
 }
 
 .main-footer h4 {
-    color: #e6b84c;
+    color: var(--gold-light);
     font-size: 18px;
     font-weight: 700;
     margin-bottom: 22px;
 }
 
 .footer-brand {
-    color: white;
+    color: var(--white);
     font-size: 27px;
     font-weight: 800;
     margin-bottom: 18px;
 }
 
 .footer-description {
-    color: #cbd5e1;
+    color: #E8D9D2;
     line-height: 1.8;
     max-width: 330px;
 }
@@ -719,18 +714,18 @@ section {
 }
 
 .footer-links a {
-    color: #cbd5e1;
+    color: #E8D9D2;
     text-decoration: none;
     transition: all 0.3s ease;
 }
 
 .footer-links a:hover {
-    color: #e6b84c;
+    color: var(--gold-light);
     padding-left: 5px;
 }
 
 .main-footer .col-lg-4 p {
-    color: #cbd5e1;
+    color: #E8D9D2;
     line-height: 1.8;
 }
 
@@ -742,50 +737,14 @@ section {
 }
 
 .footer-bottom p {
-    color: #94a3b8;
+    color: #D0B2A5;
     font-size: 14px;
     margin-bottom: 0;
 }
 
-
-/* FOOTER RESPONSIVENESS */
-
-@media (max-width: 768px) {
-
-    .main-footer {
-        padding: 45px 0 20px;
-    }
-
-    .footer-bottom {
-        margin-top: 30px;
-    }
-
-}
-.about-highlights {
-    display: flex;
-    gap: 35px;
-    margin-top: 30px;
-    flex-wrap: wrap;
-}
-
-.about-highlights h4 {
-    color: var(--gold);
-    font-size: 25px;
-    font-weight: 800;
-    margin-bottom: 5px;
-}
-
-.about-highlights p {
-    color: var(--primary);
-    font-size: 14px;
-    font-weight: 600;
-    margin: 0;
-}
-.mv-icon {
-    font-size: 32px;
-    margin-bottom: 18px;
-}
-/* ABOUT HIGHLIGHTS */
+/* =================================
+   ABOUT HIGHLIGHTS
+================================= */
 
 .about-highlights {
     display: flex;
@@ -808,7 +767,14 @@ section {
     margin: 0;
 }
 
-/* Why Choose CampusConnect */
+.mv-icon {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+/* =================================
+   WHY CHOOSE CAMPUSCONNECT
+================================= */
 
 .why-choose {
     background-color: var(--white);
@@ -838,7 +804,7 @@ section {
 
 .why-card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 12px 25px rgba(20, 33, 61, 0.10);
+    box-shadow: 0 12px 25px rgba(74,35,48,0.10);
 }
 
 .why-card h3 {
@@ -861,12 +827,14 @@ section {
     margin: 0;
 }
 
-/* UPCOMING EVENTS HERO */
+/* =================================
+   UPCOMING EVENTS HERO
+================================= */
 
 .events-hero {
-    background: linear-gradient(120deg, #101b33, #1c3154);
+    background: linear-gradient(120deg, #4A2330, #713D4B);
     padding: 100px 0;
-    color: white;
+    color: var(--white);
 }
 
 .events-label {
@@ -884,21 +852,21 @@ section {
 }
 
 .events-hero p {
-    color: #dbe3ef;
+    color: #E8D9D2;
     font-size: 17px;
     max-width: 650px;
     margin: auto;
     line-height: 1.8;
 }
 
-/* UPCOMING EVENTS PAGE */
+/* =================================
+   UPCOMING EVENTS PAGE
+================================= */
 
 .upcoming-events {
     background-color: var(--light-bg);
     padding: 80px 0;
 }
-
-/* EVENTS HEADING */
 
 .events-heading {
     margin-bottom: 45px;
@@ -933,7 +901,7 @@ section {
 .category-btn {
     text-decoration: none;
     color: var(--primary);
-    background-color: white;
+    background-color: var(--white);
     border: 1px solid var(--border);
     padding: 11px 22px;
     border-radius: 30px;
@@ -945,17 +913,17 @@ section {
 .category-btn:hover,
 .category-btn.active {
     background-color: var(--primary);
-    color: white;
+    color: var(--white);
     border-color: var(--primary);
 }
 
 /* FEATURED EVENT */
 
 .featured-event {
-    background-color: white;
+    background-color: var(--white);
     border-radius: 18px;
     overflow: hidden;
-    box-shadow: 0 10px 35px rgba(20, 33, 61, 0.08);
+    box-shadow: 0 10px 35px rgba(74,35,48,0.08);
 }
 
 .featured-event-image {
@@ -995,103 +963,111 @@ section {
     font-weight: 700;
 }
 
-/* MOBILE RESPONSIVE */
+/* =================================
+   PAGE HEADER
+================================= */
 
-@media (max-width: 768px) {
-
-    .upcoming-events {
-        padding: 55px 0;
-    }
-
-    .featured-event-image {
-        height: 260px;
-    }
-
-    .featured-event-content {
-        padding: 28px;
-    }
-
-    .featured-event-content h2 {
-        font-size: 29px;
-    }
-
-}
-/* PAGE HEADER */
 .page-header {
-  background: linear-gradient(135deg, #1e3c72, #2a5298);
-  color: #fff;
-  padding: 70px 0;
+    background: linear-gradient(120deg, #4A2330, #713D4B);
+    color: var(--white);
+    padding: 70px 0;
 }
-.page-header h1 { font-weight: 700; }
-.page-header p  { opacity: 0.85; margin: 0; }
 
-/* EVENTS SECTION */
+.page-header h1 {
+    font-weight: 700;
+}
+
+.page-header p {
+    opacity: 0.9;
+    margin: 0;
+}
+
+/* =================================
+   EVENTS SECTION
+================================= */
+
 .events-section {
-  padding: 60px 0;
-  background-color: #f5f7fa;
+    padding: 60px 0;
+    background-color: var(--light-bg);
 }
 
 /* EVENT CARD */
+
 .event-card {
-  border: none;
-  border-radius: 14px;
-  overflow: hidden;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-.event-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(74,35,48,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.event-image-wrap { position: relative; }
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(74,35,48,0.15);
+}
+
+.event-image-wrap {
+    position: relative;
+    width: 100%;
+}
+
 .event-image-wrap img {
-  height: 220px;
-  object-fit: cover;   /* keeps all images the same size */
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
 }
 
 .event-category {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  background: #ff9800;
-  color: #fff;
-  padding: 4px 12px;
-  border-radius: 20px;
-  font-size: 0.8rem;
-  font-weight: 600;
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--gold);
+    color: var(--white);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
 }
 
 .event-details {
-  list-style: none;
-  padding: 0;
-  margin: 12px 0 0;
-  font-size: 0.9rem;
-  color: #555;
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0;
+    font-size: 0.9rem;
+    color: var(--text);
 }
-.event-details li { margin-bottom: 4px; }
+
+.event-details li {
+    margin-bottom: 4px;
+}
 
 .btn-event {
-  background-color: #2a5298;
-  color: #fff;
-  border-radius: 8px;
-  padding: 10px;
-  font-weight: 600;
-}
-.btn-event:hover {
-  background-color: #1e3c72;
-  color: #fff;
+    background-color: var(--primary);
+    color: var(--white);
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 600;
 }
 
-/* ===== PAST EVENTS HERO ===== */
+.btn-event:hover {
+    background-color: var(--primary-light);
+    color: var(--white);
+}
+
+/* =================================
+   PAST EVENTS
+================================= */
+
 .past-hero {
-    background-color: #14213d;
-    color: white;
+    background: linear-gradient(120deg, #4A2330, #713D4B);
+    color: var(--white);
     padding: 80px 20px;
 }
 
 .past-hero h1 {
-    color: #e6b84c;
+    color: var(--gold-light);
     font-size: 42px;
     font-weight: bold;
 }
@@ -1101,30 +1077,28 @@ section {
     font-size: 18px;
 }
 
-/* ===== PAST EVENTS CARDS ===== */
 .past-events-section {
-    background-color: #f4f7fb;
+    background-color: var(--light-bg);
     padding: 70px 0;
 }
 
 .past-events-section h2 {
-    color: #14213d;
+    color: var(--primary);
     font-weight: bold;
 }
 
 .past-event-card {
-    background-color: white;
+    background-color: var(--white);
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 15px rgba(74,35,48,0.08);
     height: 100%;
     transition: 0.3s;
 }
 
-/* CARD HOVER EFFECT */
 .past-event-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 8px 20px rgba(74,35,48,0.15);
 }
 
 .past-event-card img {
@@ -1138,54 +1112,52 @@ section {
 }
 
 .event-date {
-    color: #d69e28;
+    color: var(--gold);
     font-weight: bold;
 }
 
 .past-event-content h3 {
-    color: #14213d;
+    color: var(--primary);
     margin-top: 12px;
     font-weight: bold;
 }
 
 .past-event-content p {
-    color: #64748b;
+    color: var(--text);
     line-height: 1.7;
 }
 
-/* ===== HOMEPAGE UPCOMING EVENTS ===== */
+/* =================================
+   HOMEPAGE UPCOMING EVENTS
+================================= */
 
 .home-events-section {
-    background-color: #f4f7fb;
+    background-color: var(--light-bg);
     padding: 80px 0;
 }
 
 .home-events-title {
-    color: #14213d;
+    color: var(--primary);
     font-size: 36px;
     font-weight: bold;
 }
 
 .home-events-subtitle {
-    color: #64748b;
+    color: var(--text);
 }
 
-/* EVENT CARDS */
-
 .home-event-card {
-    background-color: white;
+    background-color: var(--white);
     border-radius: 12px;
     overflow: hidden;
     height: 100%;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 15px rgba(74,35,48,0.08);
     transition: 0.3s;
 }
 
-/* CARD HOVER EFFECT */
-
 .home-event-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 8px 20px rgba(74,35,48,0.15);
 }
 
 .home-event-card img {
@@ -1199,19 +1171,19 @@ section {
 }
 
 .home-event-date {
-    color: #d69e28;
+    color: var(--gold);
     font-weight: bold;
     font-size: 14px;
 }
 
 .home-event-content h4 {
-    color: #14213d;
+    color: var(--primary);
     font-weight: bold;
     margin-top: 12px;
 }
 
 .home-event-content p {
-    color: #64748b;
+    color: var(--text);
     line-height: 1.6;
     min-height: 75px;
 }
@@ -1220,8 +1192,8 @@ section {
 
 .event-register-btn {
     display: inline-block;
-    background-color: #14213d;
-    color: white;
+    background-color: var(--primary);
+    color: var(--white);
     padding: 10px 18px;
     border-radius: 6px;
     text-decoration: none;
@@ -1229,16 +1201,16 @@ section {
 }
 
 .event-register-btn:hover {
-    background-color: #d69e28;
-    color: #14213d;
+    background-color: var(--primary-light);
+    color: var(--white);
 }
 
 /* VIEW ALL EVENTS BUTTON */
 
 .view-all-events-btn {
     display: inline-block;
-    background-color: #d69e28;
-    color: #14213d;
+    background-color: var(--gold);
+    color: var(--primary);
     padding: 12px 25px;
     border-radius: 6px;
     font-weight: bold;
@@ -1247,39 +1219,33 @@ section {
 }
 
 .view-all-events-btn:hover {
-    background-color: #14213d;
-    color: white;
+    background-color: var(--primary);
+    color: var(--white);
 }
 
-.home-events-section {
-    padding: 80px 0;
-}
-/* REGISTRATION SECTION */
-
-.registration-section {
-    padding: 80px 0;
-    background-color: #f4f7fb;
-}
+/* =================================
+   REGISTRATION PAGE
+================================= */
 
 .registration-card {
-    background-color: #ffffff;
+    background-color: var(--white);
     padding: 35px;
     border-radius: 15px;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 5px 25px rgba(74,35,48,0.08);
 }
 
 .registration-card h2 {
-    color: #14213d;
+    color: var(--primary);
     font-weight: bold;
 }
 
 .registration-card p {
-    color: #64748b;
+    color: var(--text);
     margin-bottom: 25px;
 }
 
 .registration-card .form-label {
-    color: #14213d;
+    color: var(--primary);
     font-weight: 600;
 }
 
@@ -1289,33 +1255,14 @@ section {
 }
 
 .registration-card .btn {
-    background-color: #d69e28;
+    background-color: var(--gold);
     border: none;
-    color: #14213d;
+    color: var(--primary);
     font-weight: bold;
     padding: 12px;
 }
 
-/* WELCOME CONTENT */
-
-.welcome-content {
-    padding: 30px;
-}
-
-.welcome-content span {
-    color: #d69e28;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-.welcome-content h1 {
-    color: #14213d;
-    font-weight: bold;
-    font-size: 42px;
-    margin: 20px 0;
-}
-
-.welcome-content p {
-    color: #64748b;
-    line-height: 1.8;
+.registration-card .btn:hover {
+    background-color: var(--primary);
+    color: var(--white);
 }
