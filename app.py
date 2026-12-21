@@ -1,4 +1,4 @@
-
+from config import DB_PASSWORD
 from flask import Flask, render_template, request 
 import mysql.connector
 
@@ -8,7 +8,7 @@ def get_db_connection():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="Tulsidas22@",
+        password="DB_PASSWORD",
         database="campusconnect"
     )
 
