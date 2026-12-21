@@ -4,26 +4,27 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Campus connect</title>
-    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   </head>
   <body>
    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
   <div class="container-fluid">
-    <a class="navbar-brand fw-bold" href="index.html">CampusConnect</a>
+   <a class="navbar-brand fw-bold" href="{{ url_for('home') }}">CampusConnect</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          <a class="nav-link active" aria-current="page" href="{{ url_for('home') }}">Home</a>
         </li>
        
 <li class="nav-item dropdown">
 
     <a class="nav-link  dropdown-toggle"
-       href="events.html"
+       href="{{ url_for('events') }}"
        role="button"
        data-bs-toggle="dropdown"
        aria-expanded="false">
@@ -35,13 +36,13 @@
     <ul class="dropdown-menu">
 
         <li>
-            <a class="dropdown-item " href="upcomingevents.html">
+            <a class="dropdown-item " href="{{ url_for('upcomingevents') }}">
                 Upcoming Events
             </a>
         </li>
 
         <li>
-            <a class="dropdown-item " href="pastevents.html">
+            <a class="dropdown-item " href="{{ url_for('pastevents') }}">
                 Past Events
             </a>
         </li>
@@ -51,7 +52,7 @@
 </li>
         
          <li class="nav-item">
-          <a class="nav-link " href="aboutus.html" >AboutUs</a>
+          <a class="nav-link " href="{{ url_for('aboutus') }}" >AboutUs</a>
         </li>
          
         </li>
@@ -82,7 +83,7 @@
                     happening around your university.
                 </p>
 
-                <a href="upcomingevents.html"
+                <a href="{{ url_for('upcomingevents') }}"
                    class="btn btn-warning btn-lg mt-3">
                     Explore Events →
                 </a>
@@ -91,7 +92,7 @@
 
             <div class="col-md-6 mt-4 mt-md-0">
 
-                <img src="welcone.jpeg"
+                <img src="{{ url_for('static', filename='welcone.jpeg') }}"
                      class="img-fluid hero-image"
                      alt="University campus">
 
@@ -129,7 +130,7 @@
                 <div class="feature-card h-100">
 
                     <div class="feature-image">
-                        <img src="campus pic.jpg"
+                        <img src="{{ url_for('static', filename='campus pic.jpg') }}"
                         alt="Campus Events">
                     </div>
 
@@ -137,7 +138,7 @@
                         <span class="feature-number">01</span>
                         <h4>Campus Events</h4>
                         <p>Discover seminars, workshops, festivals and exciting university activities.</p>
-                        <a href="upcomingevents.html">Explore Events →</a>
+                        <a href="{{ url_for('upcomingevents') }}">Explore Events →</a>
                     </div>
 
                 </div>
@@ -148,7 +149,7 @@
                 <div class="feature-card h-100">
 
                     <div class="feature-image">
-                        <img src="image(2).jpg"
+                        <img src="{{ url_for('static', filename='image(2).jpg') }}"
                         alt="Student Community">
                     </div>
 
@@ -156,7 +157,7 @@
                         <span class="feature-number">02</span>
                         <h4>Student Community</h4>
                         <p>Connect with fellow students, share ideas and build meaningful connections.</p>
-                        <a href="aboutus.html">Learn More →</a>
+                        <a href="{{ url_for('aboutus') }}">Learn More →</a>
                     </div>
 
                 </div>
@@ -167,15 +168,15 @@
                 <div class="feature-card h-100">
 
                     <div class="feature-image">
-                        <img src="discover.jpg"
-                        alt="Campus Updates">
+                       <img src="{{ url_for('static', filename='campus-updates.jpg') }}"
+                            alt="Campus Updates">
                     </div>
 
                     <div class="feature-body">
                         <span class="feature-number">03</span>
                         <h4>Latest Updates</h4>
                         <p>Stay informed about announcements, university news and important notices.</p>
-                        <a href="upcomingevents.html">Stay Updated →</a>
+                        <a href="{{ url_for('upcomingevents') }}">Stay Updated →</a>
                     </div>
 
                 </div>
@@ -213,7 +214,7 @@
       <div class="col-lg-4 col-md-6">
         <div class="card event-card h-100">
           <div class="event-image-wrap">
-            <img src="qawali.jpg" class="card-img-top" alt="Qawali Night">
+            <img src="{{ url_for('static', filename='qawali.jpg') }}" class="card-img-top" alt="Qawali Night">
             <span class="event-category">Music</span>
           </div>
           <div class="card-body">
@@ -234,7 +235,7 @@
       <div class="col-lg-4 col-md-6">
         <div class="card event-card h-100">
           <div class="event-image-wrap">
-            <img src="novT7EHw2nlYslelx3vvFj4hPpvUcTKf3Ev0_i8zM1_GYQGkeapzpOQQs53_Ov_GiP5fOYr2Vn8Q-z9xMpYiPswfsgTtnIEgIEWw1zRYNB_HO9jvqPcU4APkI_8z2chyJQFJctwQ-KOk_u4Vbk_tc6LUIiGm5Q0BRB.jpg" alt="Hackathon">
+            <img src="{{ url_for('static', filename='novT7EHw2nlYslelx3vvFj4hPpvUcTKf3Ev0_i8zM1_GYQGkeapzpOQQs53_Ov_GiP5fOYr2Vn8Q-z9xMpYiPswfsgTtnIEgIEWw1zRYNB_HO9jvqPcU4APkI_8z2chyJQFJctwQ-KOk_u4Vbk_tc6LUIiGm5Q0BRB.jpg') }}" alt="Hackathon">
             <span class="event-category">Technology</span>
           </div>
           <div class="card-body">
@@ -255,7 +256,7 @@
       <div class="col-lg-4 col-md-6">
         <div class="card event-card h-100">
           <div class="event-image-wrap">
-            <img src="sports.jpg"card-img-top" alt="Sports Day">
+            <img src="{{ url_for('static', filename='sports.jpg') }}" class="card-img-top" alt="Sports Day">
             <span class="event-category">Sports</span>
           </div>
           <div class="card-body">
@@ -277,7 +278,7 @@
         <!-- VIEW ALL EVENTS BUTTON -->
         <div class="text-center mt-5">
 
-            <a href="upcomingevents.html" class="view-all-events-btn">
+            <a href="{{ url_for('upcomingevents') }}" class="view-all-events-btn">
                 View All Events →
             </a>
 
@@ -319,14 +320,14 @@
 
                 <ul class="footer-links">
 
-                    <li><a href="pastevents.html">Past Events</a></li>
+                    <li><a href="{{ url_for('pastevents') }}">Past Events</a></li>
 
-                    <li><a href="index.html">Home</a></li>
+                    <li><a href="{{ url_for('home') }}">Home</a></li>
 
 
-                    <li><a href="upcomingevents.html">Upcoming Events</a></li>
+                    <li><a href="{{ url_for('upcomingevents') }}">Upcoming Events</a></li>
 
-                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="{{ url_for('aboutus') }}">About Us</a></li>
 
 
                 </ul>

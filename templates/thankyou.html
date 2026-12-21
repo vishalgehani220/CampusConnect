@@ -1,0 +1,60 @@
+```html
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registration Successful</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<section class="registration-section">
+    <div class="container">
+
+        <div class="registration-card text-center">
+
+            <div class="success-icon">
+                &#10003;
+            </div>
+
+            <h1>You're All Set!</h1>
+
+            <h3>Registration Successful</h3>
+
+            <p>
+                Thank you for registering with CampusConnect.
+                Your spot is reserved, and we're excited
+                to see you at the event!
+            </p>
+
+            <div class="registration-buttons">
+
+                <a href="{{ url_for('home') }}"
+                   class="btn btn-warning">
+                    Back to Home
+                </a>
+
+               
+
+            </div>
+
+            <div class="success-footer">
+                <p>Made for students, by students.</p>
+                <strong>CampusConnect</strong>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
+```

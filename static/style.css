@@ -1266,3 +1266,122 @@ section {
     background-color: var(--primary);
     color: var(--white);
 }
+/* Registration Success Page */
+
+.registration-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #FAF6F7, #F8EEF1);
+    padding: 40px 15px;
+}
+
+.registration-card {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 55px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(74, 20, 37, 0.12);
+    border-top: 5px solid #6D1F36;
+}
+
+.success-icon {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background-color: #e6f5ec;
+    color: #269653;
+    font-size: 48px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.registration-card h1 {
+    color: #4A1425;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.registration-card h3 {
+    color: #6D1F36;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.registration-card p {
+    color: #4B3540;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.registration-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.registration-buttons .btn {
+    padding: 11px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.registration-buttons .btn-warning {
+    background-color: #6D1F36;
+    border-color: #6D1F36;
+    color: white;
+}
+
+.registration-buttons .btn-warning:hover {
+    background-color: #4A1425;
+    border-color: #4A1425;
+}
+
+.registration-buttons .btn-outline-primary {
+    color: #6D1F36;
+    border-color: #6D1F36;
+}
+
+.registration-buttons .btn-outline-primary:hover {
+    background-color: #6D1F36;
+    color: white;
+}
+
+.success-footer {
+    border-top: 1px solid #f0e3e7;
+    margin-top: 35px;
+    padding-top: 20px;
+}
+
+.success-footer p {
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #8b737d;
+}
+
+.success-footer strong {
+    color: #6D1F36;
+    font-size: 17px;
+}
+
+@media (max-width: 576px) {
+    .registration-card {
+        padding: 40px 22px;
+    }
+
+    .registration-card h1 {
+        font-size: 30px;
+    }
+
+    .registration-buttons .btn {
+        width: 100%;
+    }
+}
