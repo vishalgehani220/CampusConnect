@@ -1,10 +1,11 @@
 
+from config import DB_PASSWORD
 import mysql.connector
 
 mydb = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="Tulsidas22@",
+    password=DB_PASSWORD,
     database="campusconnect"
 )
 
@@ -14,6 +15,8 @@ cursor = mydb.cursor()
 cursor.execute("SELECT * FROM event")
 events = cursor.fetchall()
 
+print("\nAVAILABLE EVENTS")
+
 for event in events:
     print("Event ID:", event[0])
     print("Event Name:", event[1])
@@ -21,21 +24,22 @@ for event in events:
     print("Location:", event[3])
     print("----------------------")
 
-# Participant registration
+# Take participant details
 studentID = int(input("Enter Student ID: "))
 name = input("Enter your name: ")
 email = input("Enter your email: ")
 eventID = int(input("Enter Event ID: "))
 
+# Check duplicate registration
 cursor.execute(
-    "SELECT * FROM participants WHERE studentID = %s OR participantEMAIL = %s",
-    (studentID, email)
+    "SELECT * FROM participants WHERE studentID = %s AND eventID = %s",
+    (studentID, eventID)
 )
 
 result = cursor.fetchone()
 
 if result:
-    print("Student ID or Email already registered!")
+    print("You are already registered for this event!")
 
 else:
     sql = """INSERT INTO participants
@@ -49,6 +53,5 @@ else:
 
     print("Registration successful!")
 
-# Close connection at the end
 cursor.close()
 mydb.close()

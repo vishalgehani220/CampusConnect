@@ -1,3 +1,4 @@
+
 from config import DB_PASSWORD
 import mysql.connector
 import matplotlib.pyplot as plt
@@ -5,7 +6,7 @@ import matplotlib.pyplot as plt
 db = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="DB_PASSWORD",
+    password=DB_PASSWORD,
     database="campusconnect"
 )
 
