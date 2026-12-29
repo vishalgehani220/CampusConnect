@@ -1,13 +1,19 @@
+print("Starting program...", flush=True)
 
 from config import DB_PASSWORD
 import mysql.connector
 
+print("Connecting to database...", flush=True)
+
 mydb = mysql.connector.connect(
-    host="localhost",
+    host="127.0.0.1",
     user="root",
     password=DB_PASSWORD,
-    database="campusconnect"
+    database="campusconnect",
+    connection_timeout=5
 )
+
+print("Database connected successfully!")
 
 cursor = mydb.cursor()
 
